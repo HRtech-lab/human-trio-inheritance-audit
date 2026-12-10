@@ -1,0 +1,20 @@
+##fileformat=VCFv4.3
+##contig=<ID=chr1,length=248956422>
+##contig=<ID=chrX,length=156040895>
+##FILTER=<ID=q10,Description="Synthetic failed site">
+##ALT=<ID=NON_REF,Description="Unobserved alternate allele">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Genotype quality">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	father	mother	child_a	child_b
+chr1	101	base	A	G	.	PASS	.	GT:DP:GQ	0/0:20:60	1/1:23:60	0|1:22:60	1/0:24:60
+chr1	102	ambiguous	C	A	.	PASS	.	GT:DP:GQ	0/1:20:60	0/1:23:60	0/1:22:60	1/1:24:60
+chr1	103	absent	G	C	.	PASS	.	GT:DP:GQ	0/0:20:60	0/0:23:60	0/1:22:60	0/0:24:60
+chr1	104	multiallelic	T	G,C	.	PASS	.	GT:DP:GQ	1/2:20:60	0/0:23:60	1/2:22:60	0|2:24:60
+chr1	105	missing	A	G	.	PASS	.	GT:DP:GQ	0/1:20:60	0/0:23:60	./.:.:.	0/1:24:60
+chr1	106	quality	A	AG	.	PASS	.	GT:DP:GQ	0/0:20:60	0/1:23:60	0/1:22:5	0/1:.:60
+chr1	107	ploidy	A	G	.	PASS	.	GT:DP:GQ	0:20:60	0/1:23:60	0/1:22:60	0/1:24:60
+chr1	108	filtered	A	G	.	q10	.	GT:DP:GQ	0/0:20:60	0/0:23:60	0/1:22:60	0/1:24:60
+chr1	109	symbolic	A	<NON_REF>	.	PASS	.	GT:DP:GQ	0/0:20:60	0/0:23:60	0/0:22:60	0/0:24:60
+chr1	110	threshold	T	A	.	.	.	GT:DP:GQ	0/0:8:20	0/0:23:60	0/0:22:60	0/0:24:60
+chrX	100	sex-chromosome	A	G	.	PASS	.	GT:DP:GQ	0/0:20:60	0/0:23:60	0/1:22:60	0/1:24:60

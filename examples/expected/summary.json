@@ -1,0 +1,61 @@
+{
+  "thresholds": {
+    "min_dp": 8,
+    "min_gq": 20
+  },
+  "records": {
+    "eligible": 8,
+    "non_autosomal": 1,
+    "non_sequence_alleles": 1,
+    "site_filtered": 1
+  },
+  "trios": [
+    {
+      "family": "demo",
+      "child": "child_a",
+      "father": "father",
+      "mother": "mother",
+      "assessed": 5,
+      "inconsistent": 2,
+      "inconsistency_rate": 0.4,
+      "resolved_heterozygous_origin": 1,
+      "status_counts": {
+        "consistent": 3,
+        "child_allele_absent_from_parents": 1,
+        "impossible_parental_combination": 1,
+        "missing_genotype": 1,
+        "non_diploid_genotype": 1,
+        "quality_unavailable": 0,
+        "low_quality": 1
+      },
+      "all_exclusion_reasons": {
+        "low_quality": 1,
+        "missing_genotype": 1,
+        "non_diploid_genotype": 1
+      }
+    },
+    {
+      "family": "demo",
+      "child": "child_b",
+      "father": "father",
+      "mother": "mother",
+      "assessed": 6,
+      "inconsistent": 0,
+      "inconsistency_rate": 0.0,
+      "resolved_heterozygous_origin": 3,
+      "status_counts": {
+        "consistent": 6,
+        "child_allele_absent_from_parents": 0,
+        "impossible_parental_combination": 0,
+        "missing_genotype": 0,
+        "non_diploid_genotype": 1,
+        "quality_unavailable": 1,
+        "low_quality": 0
+      },
+      "all_exclusion_reasons": {
+        "non_diploid_genotype": 1,
+        "quality_unavailable": 1
+      }
+    }
+  ]
+}
